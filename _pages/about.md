@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: UX Researcher → Data Analyst · CS Student at CU Boulder
+subtitle: UX Researcher → Software Developer · CS Student at CU Boulder
 
 profile:
   align: right
@@ -10,7 +10,7 @@ profile:
   image_circular: true
 ---
 
-I’m a UX researcher turned data analyst, finishing a second degree in computer science at the University of Colorado Boulder. After 2+ years studying how people use products, I’m now building the tools that help teams understand their data, from interactive dashboards to the code behind them.
+I’m a UX researcher turned software developer, finishing a second degree in computer science at the University of Colorado Boulder. After 2+ years studying how people use products, I’m now building the tools that help teams understand their data, from interactive dashboards to the code behind them.
 
 I hold a B.A. in English from the University of Texas at Austin, which shows in how I communicate findings: clearly, and for the people who need to act on them.
 
