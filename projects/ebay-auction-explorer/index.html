@@ -1,0 +1,117 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> eBay Auction Explorer | Layce Smith </title> <meta name="author" content="Layce D. Smith"> <meta name="description" content="A Tableau dashboard showing how opening bids shape Cartier watch auctions"> <meta name="keywords" content="jekyll, jekyll-theme, academic-website, portfolio-website"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 930px;
+  }
+</style> <link rel="stylesheet" href="/layce-smith/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/layce-smith/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%E2%9A%9B%EF%B8%8F&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/layce-smith/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://lasm5605.github.io/layce-smith/projects/ebay-auction-explorer/"> <script src="/layce-smith/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/layce-smith/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/layce-smith/"> Layce Smith </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/layce-smith/">about </a> </li> <li class="nav-item active"> <a class="nav-link" href="/layce-smith/projects/">projects <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/layce-smith/cv/">cv </a> </li> <li class="nav-item "> <a class="nav-link" href="/layce-smith/repositories/">repositories </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">eBay Auction Explorer</h1> <p class="post-description">A Tableau dashboard showing how opening bids shape Cartier watch auctions</p> </header> <article> <div class="mathjax_ignore"> <p><strong>Role:</strong> Data preparation, visualization design, dashboard build, and analysis (solo project)<br> <strong>Timeline:</strong> September–November 2026, information visualization coursework<br> <strong>Tools:</strong> Tableau, Google Sheets, WebAIM Contrast Checker<br> <strong>Data:</strong> 135 eBay auctions of Cartier watches, from a public dataset</p> <p>I built an interactive Tableau dashboard that helps eBay resellers choose an opening bid and auction length, based on 135 past Cartier watch auctions. Each tenfold increase in the opening bid went with about 27% fewer bids. What seems to put bidders off is a start that is high for that particular watch, not a high dollar amount.</p> <p><img src="/layce-smith/assets/img/ebay-auction-dashboard.png" alt="Tableau dashboard with auction length and opening bid filters, a scatterplot of opening bid against number of bids in three price tiers, a box plot of final price by opening bid range, and a scatterplot of opening bid as a percentage of final price" style="width: 100%; height: auto;"></p> <p><em>The final dashboard. The two filters at the top control the charts below, and each dot is one auction.</em></p> <hr> <h2 id="the-problem">The problem</h2> <p>Opening bid and auction length are two of the few things an eBay seller controls, and many sellers set them by habit. A low start may attract bidders but risks a cheap sale. A high start protects the item’s value but may scare buyers away.</p> <p>Resellers are practical decision-makers, not analysts, so I wanted them to explore past auctions like their own without reading a statistical model. The dashboard answers three questions:</p> <ol> <li>How does the opening bid relate to the number of bids?</li> <li>Do auctions that open low end higher or lower than those that open high?</li> <li>Does auction length change either pattern?</li> </ol> <hr> <h2 id="process">Process</h2> <h3 id="preparing-the-data">1. Preparing the data</h3> <p>The raw data came as three files (3-, 5- and 7-day auctions) with one row per bid. I combined them into one table with one row per auction, then added a bid count and the opening bid as a share of the final price.</p> <p>Two quirks in the data changed my plan:</p> <ul> <li> <strong>“Bid” is not the listed price.</strong> Some later bids were lower than earlier ones. eBay bids automatically up to each buyer’s limit, so the column records the most a bidder would pay. I dropped my plan to measure how fast bids climbed.</li> <li> <strong>Times are days since the auction opened.</strong> With no calendar date or hour, I could not study the best time to list, so I dropped that question too.</li> </ul> <h3 id="designing-the-dashboard">2. Designing the dashboard</h3> <p>I started with four charts, critiqued the wireframe with an AI assistant, and kept the suggestions that served the seller’s questions. The most useful catch was a circular chart: it plotted price ratio (final price ÷ opening bid) against opening bid, so one axis was partly built from the other. I replaced it with final price.</p> <p><img src="/layce-smith/assets/img/ebay-auction-wireframes.png" alt="Two grayscale dashboard wireframes side by side, each with four chart areas; the second replaces the price ratio chart with final price by opening bid range" style="width: 100%; height: auto;"></p> <p><em>First wireframe (left) and the revision after critique (right).</em></p> <p>The key decisions in the final version:</p> <ul> <li> <strong>Auction length became a filter.</strong> It began as its own chart. As a filter, it shows how length affects every other pattern in place.</li> <li> <strong>Log scales.</strong> About 90% of auctions opened at $500 or less, so a linear axis crushed them into one corner.</li> <li> <strong>Three price tiers, side by side.</strong> Splitting the scatterplot by final price tests whether a pattern holds for both cheap and expensive watches.</li> <li> <strong>Box plots with every auction shown.</strong> An average would hide the spread, which is the seller’s risk. Groups with fewer than five auctions show dots only, so small samples do not look more reliable than they are.</li> <li> <strong>Repeatable jitter.</strong> Many auctions open at exactly $1, $10 or $100. I offset overlapping dots using the auction ID, so they separate but never move between views.</li> <li> <strong>Accessible color.</strong> The teal dots have 3.38:1 contrast, above the 3:1 WCAG minimum for chart marks. The dark gray I checked reaches 12.63:1.</li> </ul> <hr> <h2 id="what-i-found">What I found</h2> <h3 id="higher-opening-bids-go-with-fewer-bids">Higher opening bids go with fewer bids</h3> <p>The trend slopes down in all three price tiers. In the middle tier, each tenfold increase in opening bid goes with about 30% fewer bids (R² = 0.28, p &lt; 0.001).</p> <h3 id="what-matters-is-the-bid-relative-to-the-watch">What matters is the bid relative to the watch</h3> <p>Filtering revealed a twist. Among expensive watches, opening anywhere from $1 to $100 made little difference to bidding. Between $100 and $1,500, higher starts drew clearly fewer bids (R² = 0.30, p = 0.01).</p> <p>That suggested sellers should think in proportions: $100 is trivial for a $3,000 watch but half the value of a $200 one. I added a second scatterplot of opening bid as a percentage of final price, and the slopes came out similar across all three tiers.</p> <h3 id="more-bidding-does-not-clearly-mean-a-higher-price">More bidding does not clearly mean a higher price</h3> <table> <thead> <tr> <th style="text-align: left">Opening bid</th> <th style="text-align: right">Auctions</th> <th style="text-align: right">Median bids</th> <th style="text-align: right">Median final price</th> </tr> </thead> <tbody> <tr> <td style="text-align: left">$1 or less</td> <td style="text-align: right">40</td> <td style="text-align: right">21.5</td> <td style="text-align: right">$630</td> </tr> <tr> <td style="text-align: left">$1–50</td> <td style="text-align: right">22</td> <td style="text-align: right">12.5</td> <td style="text-align: right">$242</td> </tr> <tr> <td style="text-align: left">$50–100</td> <td style="text-align: right">19</td> <td style="text-align: right">14</td> <td style="text-align: right">$407</td> </tr> <tr> <td style="text-align: left">$100–250</td> <td style="text-align: right">22</td> <td style="text-align: right">10</td> <td style="text-align: right">$428</td> </tr> <tr> <td style="text-align: left">$250–500</td> <td style="text-align: right">18</td> <td style="text-align: right">12</td> <td style="text-align: right">$980</td> </tr> <tr> <td style="text-align: left">$500+</td> <td style="text-align: right">14</td> <td style="text-align: right">5.5</td> <td style="text-align: right">$1,728</td> </tr> </tbody> </table> <p>Starts of $1 or less drew the most bids and beat every other group up to $250 on price. But 17 of those 40 watches sold in the top price tier, against 2 of 22 in the $1–50 group. Sellers may simply list better watches at $1.</p> <h3 id="what-a-seller-can-do-with-this">What a seller can do with this</h3> <ul> <li> <strong>Want competition?</strong> Start low and accept a less predictable price.</li> <li> <strong>Want a guaranteed minimum?</strong> Start higher and expect fewer bids.</li> <li> <strong>Unsure about length?</strong> The patterns are clearest in 7-day auctions, but 38 shorter auctions are too few to say which length is best.</li> </ul> <hr> <h2 id="limits">Limits</h2> <p>These are associations, not causes. The data has no measure of a watch’s value apart from its final price, which bidding itself influences. The percentage view therefore supports my explanation but cannot prove it.</p> <h2 id="next-steps">Next steps</h2> <ul> <li>Add watch model or an independent value estimate, to separate the effect of the opening bid from the quality of the watch</li> <li>Collect more 3- and 5-day auctions, to test auction length properly</li> <li>Put the two scatterplots in one spot with a toggle between dollars and percentage</li> <li>Try a ranked table that scores each auction on several measures at once, inspired by the <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4198697/" rel="external nofollow noopener" target="_blank">LineUp</a> visualization research I reviewed for this project</li> </ul> <p><em>Data: <a href="https://www.modelingonlineauctions.com/datasets" rel="external nofollow noopener" target="_blank">eBay auction datasets from Modeling Online Auctions</a>.</em></p> </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Layce D. Smith. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/layce-smith/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/layce-smith/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/layce-smith/assets/al_math/js/mathjax-setup.js"></script> <script src="/layce-smith/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/layce-smith/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/layce-smith/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/layce-smith/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/layce-smith/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/layce-smith/assets/al_img_tools/js/zoom.js"></script> <script defer src="/layce-smith/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/layce-smith/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/layce-smith/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-about",
+    title: "about",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/layce-smith/";
+    },
+  },{id: "nav-projects",
+          title: "projects",
+          description: "Selected work in front-end development, data, and UX.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/layce-smith/projects/";
+          },
+        },{id: "nav-cv",
+          title: "cv",
+          description: "My education, experience, and skills. Download the PDF for a printable version.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/layce-smith/cv/";
+          },
+        },{id: "nav-repositories",
+          title: "repositories",
+          description: "Edit the `_data/repositories.yml` and change the `github_users` and `github_repos` lists to include your own GitHub profile and repositories.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/layce-smith/repositories/";
+          },
+        },{id: "projects-ebay-auction-explorer",
+          title: 'eBay Auction Explorer',
+          description: "A Tableau dashboard showing how opening bids shape Cartier watch auctions",
+          section: "Projects",handler: () => {
+              window.location.href = "/layce-smith/projects/ebay-auction-explorer/";
+            },},{id: "projects-penny",
+          title: 'Penny',
+          description: "A Flask expense tracker for college students, built with a team of three",
+          section: "Projects",handler: () => {
+              window.location.href = "/layce-smith/projects/penny/";
+            },},{id: "projects-to-do-ta-da",
+          title: 'To Do Ta Da',
+          description: "A React task dashboard, from wireframe to deployment",
+          section: "Projects",handler: () => {
+              window.location.href = "/layce-smith/projects/to-do-ta-da/";
+            },},{
+        id: 'social-linkedin',
+        title: 'Linkedin',
+        section: 'Socials',
+        handler: () => {
+          window.open("", "_blank");
+        },
+      },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/lasm5605", "_blank");
+        },
+      },{
+        id: 'social-cv',
+        title: 'CV',
+        section: 'Socials',
+        handler: () => {
+          window.open("/layce-smith/assets/pdf/LayceSmithCV.pdf", "_blank");
+        },
+      },{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%6C%61%79%63%65%64%73%6D%69%74%68@%67%6D%61%69%6C.%63%6F%6D", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/layce-smith/assets/al_search/js/shortcut-key.js"></script> </body> </html>
