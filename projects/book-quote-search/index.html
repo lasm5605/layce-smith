@@ -1,0 +1,127 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Book Quote Search | Layce Smith </title> <meta name="author" content="Layce D. Smith"> <meta name="description" content="A C++ search tool built on a suffix tree I wrote from scratch"> <meta name="keywords" content="jekyll, jekyll-theme, academic-website, portfolio-website"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 930px;
+  }
+</style> <link rel="stylesheet" href="/layce-smith/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/layce-smith/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%E2%9A%9B%EF%B8%8F&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/layce-smith/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://lasm5605.github.io/layce-smith/projects/book-quote-search/"> <script src="/layce-smith/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/layce-smith/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/layce-smith/"> Layce Smith </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/layce-smith/">about </a> </li> <li class="nav-item active"> <a class="nav-link" href="/layce-smith/projects/">projects <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/layce-smith/cv/">cv </a> </li> <li class="nav-item "> <a class="nav-link" href="/layce-smith/repositories/">repositories </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Book Quote Search</h1> <p class="post-description">A C++ search tool built on a suffix tree I wrote from scratch</p> </header> <article> <div class="mathjax_ignore"> <p><strong><a href="https://github.com/lasm5605/book-quote-search" rel="external nofollow noopener" target="_blank">Source code</a></strong></p> <p><strong>Role:</strong> Developer (solo project)<br> <strong>Timeline:</strong> December 2024, final project for a data structures course<br> <strong>Stack:</strong> C++ (standard library only), g++</p> <p>Book Quote Search is a command-line program that searches a book for a word and returns the sentences that contain it. It runs on a suffix tree, a data structure built for fast text search, which I wrote from scratch with structs and pointers. The sample text is Chapter 1 of <em>Pride and Prejudice</em>.</p> <p>Searching for <code class="language-plaintext highlighter-rouge">girls</code> returns quotes like this one:</p> <div class="language-text highlighter-rouge"> <div class="highlight"><pre class="highlight"><code>search for: girls
+
+search results:
+
+What a fine thing for our girls!
+</code></pre></div> </div> <hr> <h2 id="what-is-a-suffix-tree">What is a suffix tree?</h2> <p>A suffix tree stores every ending of a piece of text. For “hello,” those are “hello,” “ello,” “llo,” “lo,” and “o.” Endings that start with the same letters share a branch.</p> <p>Any word in the text is the start of one of those endings. To find a word, you follow matching letters down from the root instead of scanning the whole text.</p> <p><img src="/layce-smith/assets/img/book-quote-search-tree.png" alt="Suffix tree for the word hello. The root has branches for hello, ello, l, o, and the end marker. The l branch splits into two leaves because hello contains two l's." style="width: 100%; height: auto;"></p> <p><em>The two endings that start with “l” share a branch, then split.</em></p> <h2 id="how-it-works">How it works</h2> <ol> <li> <strong>Split the text into sentences.</strong> The program reads the chapter, breaks it at each period, exclamation point, or question mark, and tidies stray spaces and quotation marks.</li> <li> <strong>Build a tree for each sentence.</strong> Each sentence gets its own suffix tree, 60 in all for the chapter.</li> <li> <strong>Merge matching branches.</strong> A cleanup step finds neighboring branches that start with the same letter and moves them under a shared one.</li> <li> <strong>Search every tree.</strong> When a tree contains the search word, the program prints that tree’s sentence.</li> </ol> <h2 id="key-decisions">Key decisions</h2> <ul> <li> <strong>One tree per sentence.</strong> A single tree for the whole chapter would show where a word appears, but I’d still have to work out which sentence it came from. With separate trees, a match leads straight to its quote.</li> <li> <strong>No libraries for the tree.</strong> I built the nodes, edges, and search myself, because understanding the structure was the point of the project.</li> <li> <strong>Visible trees.</strong> The program prints every tree it builds. I compared that output with <a href="https://visualgo.net/en/suffixtree" rel="external nofollow noopener" target="_blank">VisuAlgo’s suffix tree tool</a> to check my work.</li> </ul> <hr> <h2 id="finding-and-fixing-a-search-bug">Finding and fixing a search bug</h2> <p>Checking the program against a plain text search showed that it was missing quotes. It never returned a wrong sentence, but it found only 85% of the right ones.</p> <p>The bug was in how the search moved through the tree. Each time it went down a level, it skipped the first branch there. If the word continued along that branch, the search never saw it. The fix was a single <code class="language-plaintext highlighter-rouge">continue</code> statement, so the search starts each new level from its first branch.</p> <p>Results for all 341 different words in the chapter:</p> <table> <thead> <tr> <th style="text-align: left">Measure</th> <th style="text-align: right">Before</th> <th style="text-align: right">After</th> </tr> </thead> <tbody> <tr> <td style="text-align: left">Matching sentences found</td> <td style="text-align: right">1,006 of 1,186</td> <td style="text-align: right">1,186 of 1,186</td> </tr> <tr> <td style="text-align: left">Words with every match found</td> <td style="text-align: right">236 of 341</td> <td style="text-align: right">341 of 341</td> </tr> <tr> <td style="text-align: left">Sentences returned that don’t contain the word</td> <td style="text-align: right">0</td> <td style="text-align: right">0</td> </tr> </tbody> </table> <p>The bug was easy to miss because most searches still returned good quotes. Only a full comparison showed what was left out.</p> <h2 id="known-issues">Known issues</h2> <ul> <li> <strong>Shallow trees:</strong> branches aren’t fully merged below about two levels, so these aren’t yet complete suffix trees. The search finds every word in this chapter, but a longer text could expose gaps.</li> <li> <strong>Exact capitalization:</strong> searching for <code class="language-plaintext highlighter-rouge">mister</code> won’t find “Mister.”</li> <li> <strong>One word at a time:</strong> the search can’t handle phrases.</li> <li> <strong>Too much output:</strong> the program prints thousands of lines of tree details before the search prompt.</li> <li> <strong>One chapter only:</strong> each text has to be cleaned by hand before the program can read it.</li> </ul> <h2 id="what-id-do-next">What I’d do next</h2> <ul> <li>Turn the comparison with plain text search into an automated test</li> <li>Rebuild the trees with Ukkonen’s algorithm, which handles any depth and builds each tree in time proportional to the length of its text</li> <li>Ignore capitalization and support phrases</li> <li>Hide the tree printout unless it’s asked for</li> <li>Let the user choose which book to search</li> </ul> </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Layce D. Smith. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/layce-smith/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/layce-smith/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/layce-smith/assets/al_math/js/mathjax-setup.js"></script> <script src="/layce-smith/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/layce-smith/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/layce-smith/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/layce-smith/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/layce-smith/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/layce-smith/assets/al_img_tools/js/zoom.js"></script> <script defer src="/layce-smith/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/layce-smith/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/layce-smith/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-about",
+    title: "about",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/layce-smith/";
+    },
+  },{id: "nav-projects",
+          title: "projects",
+          description: "Selected work in front-end development, data, and UX.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/layce-smith/projects/";
+          },
+        },{id: "nav-cv",
+          title: "cv",
+          description: "My education, experience, and skills. Download the PDF for a printable version.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/layce-smith/cv/";
+          },
+        },{id: "nav-repositories",
+          title: "repositories",
+          description: "Edit the `_data/repositories.yml` and change the `github_users` and `github_repos` lists to include your own GitHub profile and repositories.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/layce-smith/repositories/";
+          },
+        },{id: "projects-book-quote-search",
+          title: 'Book Quote Search',
+          description: "A C++ search tool built on a suffix tree I wrote from scratch",
+          section: "Projects",handler: () => {
+              window.location.href = "/layce-smith/projects/book-quote-search/";
+            },},{id: "projects-ebay-auction-explorer",
+          title: 'eBay Auction Explorer',
+          description: "A Tableau dashboard showing how opening bids shape Cartier watch auctions",
+          section: "Projects",handler: () => {
+              window.location.href = "/layce-smith/projects/ebay-auction-explorer/";
+            },},{id: "projects-penny",
+          title: 'Penny',
+          description: "A Flask expense tracker for college students, built with a team of three",
+          section: "Projects",handler: () => {
+              window.location.href = "/layce-smith/projects/penny/";
+            },},{id: "projects-to-do-ta-da",
+          title: 'To Do Ta Da',
+          description: "A React task dashboard, from wireframe to deployment",
+          section: "Projects",handler: () => {
+              window.location.href = "/layce-smith/projects/to-do-ta-da/";
+            },},{
+        id: 'social-linkedin',
+        title: 'Linkedin',
+        section: 'Socials',
+        handler: () => {
+          window.open("", "_blank");
+        },
+      },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/lasm5605", "_blank");
+        },
+      },{
+        id: 'social-cv',
+        title: 'CV',
+        section: 'Socials',
+        handler: () => {
+          window.open("/layce-smith/assets/pdf/LayceSmithCV.pdf", "_blank");
+        },
+      },{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%6C%61%79%63%65%64%73%6D%69%74%68@%67%6D%61%69%6C.%63%6F%6D", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/layce-smith/assets/al_search/js/shortcut-key.js"></script> </body> </html>
